@@ -1,0 +1,90 @@
+﻿@page
+@model SistemaSalao.Pages.Admin.Agendamento.EditModel
+
+@{
+    ViewData["Title"] = "Editar Agendamento";
+    Layout = "~/Pages/Admin/Shared/_LayoutAdmin.cshtml";
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h2 style="color: var(--rose-forte); font-weight: 700;">✏️ Editar Agendamento</h2>
+            <p class="text-muted">Atualize os dados da cliente ou mude o status.</p>
+        </div>
+    </div>
+
+    <div class="card shadow-sm border-0" style="border-radius: 20px;">
+        <div class="card-body p-5">
+
+            <form method="post">
+                <div asp-validation-summary="ModelOnly" class="alert alert-danger" role="alert"></div>
+
+                <input type="hidden" asp-for="Agendamento.Id" />
+                <input type="hidden" asp-for="Agendamento.ServicoId" />
+                <div class="row">
+                    <div class="col-md-6 mb-4">
+                        <label asp-for="Agendamento.NomeCliente" class="form-label fw-bold text-secondary">Nome da Cliente</label>
+                        <input asp-for="Agendamento.NomeCliente" class="form-control form-control-lg"
+                               style="border-radius: 15px; background-color: #fffbfb; border: 1px solid #ffeef0;" />
+                        <span asp-validation-for="Agendamento.NomeCliente" class="text-danger small"></span>
+                    </div>
+
+                    <div class="col-md-6 mb-4">
+                        <label asp-for="Agendamento.TelefoneCliente" class="form-label fw-bold text-secondary">Telefone / WhatsApp</label>
+                        <input asp-for="Agendamento.TelefoneCliente" class="form-control form-control-lg"
+                               style="border-radius: 15px; background-color: #fffbfb; border: 1px solid #ffeef0;" />
+                        <span asp-validation-for="Agendamento.TelefoneCliente" class="text-danger small"></span>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col-md-6 mb-4">
+                        <label class="form-label fw-bold text-secondary">Data e Hora (Atual)</label>
+                        <input value="@Model.Agendamento.DataHoraInicio.ToString("dd/MM/yyyy HH:mm")" type="text" class="form-control form-control-lg" readonly
+                               style="border-radius: 15px; background-color: #e9ecef; border: 1px solid #ced4da;" />
+                        <small class="text-muted">*Para mudar a data, recomendamos criar um novo agendamento.</small>
+                    </div>
+
+                    <div class="col-md-6 mb-4">
+                        <label asp-for="Agendamento.Status" class="form-label fw-bold text-secondary">Situação</label>
+                        <select asp-for="Agendamento.Status" class="form-select form-select-lg"
+                                style="border-radius: 15px; background-color: #fffbfb; border: 1px solid #ffeef0; color: var(--rose-forte); font-weight: bold;">
+                            <option value="Confirmado">✅ Confirmado</option>
+                            <option value="Pendente">⏳ Pendente</option>
+                            <option value="Concluido">✨ Concluído</option>
+                            <option value="Cancelado">❌ Cancelado</option>
+                        </select>
+                        <span asp-validation-for="Agendamento.Status" class="text-danger small"></span>
+                    </div>
+                </div>
+
+                <div class="mb-4">
+                    <label asp-for="Agendamento.EmailCliente" class="form-label fw-bold text-secondary">E-mail</label>
+                    <input asp-for="Agendamento.EmailCliente" class="form-control form-control-lg"
+                           style="border-radius: 15px; background-color: #fffbfb; border: 1px solid #ffeef0;" />
+                    <span asp-validation-for="Agendamento.EmailCliente" class="text-danger small"></span>
+                </div>
+
+                <hr class="my-4 opacity-10">
+
+                <div class="d-flex gap-2">
+                    <button type="submit" class="btn btn-primary px-5 py-2 rounded-pill fw-bold border-0 shadow-sm"
+                            style="background: linear-gradient(90deg, #c76f7f, #d48391);">
+                        💾 Salvar Alterações
+                    </button>
+
+                    <a asp-page="./Index" class="btn btn-light text-secondary px-4 py-2 rounded-pill fw-bold border">
+                        Voltar
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

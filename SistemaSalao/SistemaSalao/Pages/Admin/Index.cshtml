@@ -1,0 +1,144 @@
+﻿@page
+@using System.Text.RegularExpressions
+@model SistemaSalao.Pages.Admin.IndexModel
+@{
+    ViewData["Title"] = "Dashboard";
+    Layout = "~/Pages/Admin/Shared/_LayoutAdmin.cshtml";
+}
+
+<div class="container-fluid mt-4">
+
+    <div class="d-flex align-items-center mb-4">
+        <h2 style="color: var(--rose-forte); font-weight: 700;"> Painel de Controle</h2>
+    </div>
+
+    <div class="row g-4 mb-5">
+        <div class="col-md-3">
+            <div class="card border-0 shadow-sm h-100" style="border-radius: 20px; background: linear-gradient(135deg, #fff5f6 0%, #ffffff 100%);">
+                <div class="card-body p-4 text-center">
+                    <div class="mb-2 text-secondary small fw-bold text-uppercase">Hoje</div>
+                    <h1 class="display-4 fw-bold" style="color: var(--rose-forte);">@Model.AgendamentosHoje</h1>
+                    <p class="text-muted mb-0"><i class="bi bi-calendar-event me-1"></i> Agendamentos</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card border-0 shadow-sm h-100" style="border-radius: 20px;">
+                <div class="card-body p-4 text-center">
+                    <div class="mb-2 text-secondary small fw-bold text-uppercase">Esta Semana</div>
+                    <h1 class="display-4 fw-bold text-dark">@Model.AgendamentosSemana</h1>
+                    <p class="text-muted mb-0">Clientes confirmadas</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card border-0 shadow-sm h-100" style="border-radius: 20px; border-bottom: 5px solid #ffc107 !important;">
+                <div class="card-body p-4 text-center">
+                    <div class="mb-2 text-warning small fw-bold text-uppercase">Pendentes</div>
+                    <h1 class="display-4 fw-bold text-warning">@Model.AgendamentosPendentes</h1>
+                    <a asp-page="/Admin/Agendamento/Index" class="btn btn-sm btn-outline-warning rounded-pill px-3 mt-2">Revisar</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card border-0 shadow-sm h-100" style="border-radius: 20px;">
+                <div class="card-body p-4 text-center">
+                    <div class="mb-2 text-secondary small fw-bold text-uppercase">Catálogo</div>
+                    <h1 class="display-4 fw-bold text-secondary">@Model.TotalServicos</h1>
+                    <a asp-page="/Admin/Servico/Index" class="btn btn-sm btn-light rounded-pill px-3 mt-2">Gerenciar Serviços</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="card shadow-sm border-0 overflow-hidden" style="border-radius: 20px;">
+        <div class="card-header bg-white p-4 border-bottom-0 d-flex justify-content-between align-items-center">
+            <h5 class="fw-bold m-0" style="color: var(--rose-forte);"> Próximos Agendamentos</h5>
+            <a asp-page="/Admin/Agendamento/Index" class="btn btn-primary rounded-pill px-4 shadow-sm"
+               style="background: linear-gradient(90deg, #c76f7f, #d48391); border:none;">
+                Ver Agenda Completa
+            </a>
+        </div>
+
+        <div class="card-body p-0">
+            @if (Model.ProximosAgendamentos.Any())
+            {
+                <div class="table-responsive">
+                    <table class="table table-hover align-middle mb-0">
+                        <thead style="background-color: var(--rose-forte); color: white;">
+                            <tr>
+                                <th class="py-3 text-center">Horário</th>
+                                <th class="py-3 text-center">Cliente</th>
+                                <th class="py-3 text-center">Serviço</th>
+                                <th class="py-3 text-center">Contato</th>
+                                <th class="py-3 text-center">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var item in Model.ProximosAgendamentos)
+                            {
+                                string numeroLimpo = "";
+                                if (!string.IsNullOrEmpty(item.TelefoneCliente))
+                                {
+                                    numeroLimpo = Regex.Replace(item.TelefoneCliente, "[^0-9]", "");
+                                }
+
+                                <tr>
+                                    <td class="ps-4">
+                                        <div class="fw-bold text-dark">@item.DataHoraInicio.ToString("HH:mm")</div>
+                                        <small class="text-muted">@item.DataHoraInicio.ToString("dd/MM")</small>
+                                    </td>
+                                    <td><span class="fw-bold">@item.NomeCliente</span></td>
+                                    <td>
+                                        <span class="badge bg-light text-secondary border">
+                                            @(item.Servico?.Nome ?? "Serviço Removido")
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <div class="d-flex align-items-center">
+                                            <small class="text-muted me-2">@item.TelefoneCliente</small>
+                                            @if (!string.IsNullOrEmpty(numeroLimpo))
+                                            {
+                                                <a href="https://wa.me/55@(numeroLimpo)" target="_blank"
+                                                   class="btn btn-sm btn-success rounded-circle p-0 d-flex justify-content-center align-items-center"
+                                                   style="width: 24px; height: 24px;">
+                                                    <i class="bi bi-whatsapp" style="font-size: 12px;"></i>
+                                                </a>
+                                            }
+                                        </div>
+                                    </td>
+                                    <td>
+                                        @if (item.Status == "Confirmado")
+                                        {
+                                            <span class="badge bg-success rounded-pill">Confirmado</span>
+                                        }
+                                        else if (item.Status == "Pendente")
+                                        {
+
+                                            <span class="badge bg-warning text-dark rounded-pill">Pendente</span>
+                                        }
+                                        else
+                                        {
+
+                                            <span class="badge bg-secondary rounded-pill">@item.Status</span>
+                                        }
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            }
+            else
+            {
+                <div class="text-center py-5">
+                    <div class="text-muted mb-3"><i class="bi bi-calendar-x display-4"></i></div>
+                    <p class="h5 text-muted">Tudo calmo por aqui.</p>
+                </div>
+            }
+        </div>
+    </div>
+</div>

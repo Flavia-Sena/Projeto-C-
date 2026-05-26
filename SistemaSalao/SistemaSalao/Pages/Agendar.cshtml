@@ -1,0 +1,290 @@
+﻿@page "{id:int?}"
+@model SistemaSalao.Pages.AgendarModel
+@{
+    ViewData["Title"] = "Agendar";
+    bool isEdicao = Model.Agendamento.Id > 0;
+}
+
+<style>
+    :root {
+        --rose-forte: #c76f7f;
+        --rose-claro: #ffeef0;
+    }
+
+    .step-section {
+        display: none;
+        animation: fadeIn 0.5s;
+    }
+
+    .step-active {
+        display: block;
+    }
+
+    .service-card {
+        border: 1px solid #f0f0f0;
+        border-radius: 15px;
+        padding: 15px;
+        margin-bottom: 15px;
+        cursor: pointer;
+        transition: all 0.2s;
+        background: white;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+        .service-card:hover {
+            border-color: var(--rose-forte);
+            background-color: #fffbfc;
+        }
+
+        .service-card.selected {
+            border: 2px solid var(--rose-forte);
+            background-color: var(--rose-claro);
+        }
+
+    .service-check {
+        width: 20px;
+        height: 20px;
+        border: 2px solid #ddd;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .service-card.selected .service-check::after {
+        content: '';
+        width: 10px;
+        height: 10px;
+        background: var(--rose-forte);
+        border-radius: 50%;
+    }
+
+    .time-slot {
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        padding: 10px;
+        text-align: center;
+        cursor: pointer;
+        font-weight: 500;
+        color: #555;
+        background: white;
+    }
+
+        .time-slot:hover {
+            border-color: var(--rose-forte);
+            color: var(--rose-forte);
+        }
+
+        .time-slot.selected {
+            background-color: var(--rose-forte);
+            color: white;
+            border-color: var(--rose-forte);
+            box-shadow: 0 4px 10px rgba(199, 111, 127, 0.4);
+        }
+
+    .summary-card {
+        background: white;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        padding: 25px;
+        text-align: center;
+    }
+
+    @@keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(10px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+</style>
+
+<div class="container mt-4" style="max-width: 600px;">
+
+    <div class="text-center mb-4">
+        @if (isEdicao)
+        {
+            <span class="badge bg-warning text-dark mb-2">Modo Edição</span>
+            <h3 class="fw-bold" style="color: var(--rose-forte);">Remarcar Horário ✏️</h3>
+        }
+        else
+        {
+            <h3 class="fw-bold" style="color: var(--rose-forte);">Novo Agendamento ✨</h3>
+        }
+    </div>
+
+    <form method="post" id="formAgendamento">
+        <input type="hidden" asp-for="Agendamento.Id" /> <input type="hidden" asp-for="Agendamento.ServicoId" id="inputServicoId" required />
+        <input type="hidden" asp-for="DataHoraSelecionada" id="inputDataHora" required />
+
+        <div id="step1" class="step-section step-active">
+            <h5 class="fw-bold mb-3 text-secondary">1. Qual procedimento?</h5>
+            <div id="listaServicos"></div>
+            <div class="d-grid mt-4">
+                <button type="button" class="btn btn-secondary btn-lg rounded-pill" disabled id="btnGoStep2">
+                    Continuar <i class="bi bi-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="step2" class="step-section">
+            <div class="d-flex align-items-center mb-3">
+                <button type="button" class="btn btn-link text-muted p-0 me-3" onclick="mudarPasso(1)"><i class="bi bi-arrow-left fs-4"></i></button>
+                <h5 class="fw-bold m-0 text-secondary">2. Escolha o horário</h5>
+            </div>
+
+            <div class="card border-0 shadow-sm p-3 mb-4 rounded-4">
+                <input type="date" id="inputDateDisplay" class="form-control border-0 bg-light rounded-pill text-center fw-bold fs-5"
+                       min="@DateTime.Today.ToString("yyyy-MM-dd")">
+            </div>
+
+            <div id="areaHorarios" class="row g-2 mb-4">
+                <p class="text-center text-muted mt-3">Selecione uma data acima.</p>
+            </div>
+
+            <div class="d-grid">
+                <button type="button" class="btn btn-secondary btn-lg rounded-pill" disabled id="btnGoStep3">
+                    Revisar <i class="bi bi-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="step3" class="step-section">
+            <div class="d-flex align-items-center mb-3">
+                <button type="button" class="btn btn-link text-muted p-0 me-3" onclick="mudarPasso(2)"><i class="bi bi-arrow-left fs-4"></i></button>
+                <h5 class="fw-bold m-0 text-secondary">3. Tudo certo?</h5>
+            </div>
+
+            <div class="summary-card">
+                <div class="mb-4">
+                    <h4 class="fw-bold" id="resumoServico">...</h4>
+                    <p class="text-muted fs-5" id="resumoDataHora">...</p>
+                </div>
+                <hr>
+                <div class="d-flex justify-content-between">
+                    <span>Total</span>
+                    <span class="fs-4 fw-bold" style="color: var(--rose-forte);" id="resumoPreco">...</span>
+                </div>
+            </div>
+
+            <div class="d-grid mt-4">
+                <button type="submit" class="btn btn-lg rounded-pill text-white fw-bold py-3"
+                        style="background-color: var(--rose-forte); box-shadow: 0 10px 20px rgba(199, 111, 127, 0.3);">
+                    @(isEdicao ? "Salvar Alterações" : "Confirmar Agendamento")
+                </button>
+            </div>
+        </div>
+    </form>
+</div>
+
+@section Scripts {
+    <script>
+        const servicos = @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model.ServicosJson));
+
+        let idServicoInicial = '@Model.Agendamento.ServicoId';
+
+        let servicoSelecionado = null;
+        let dataSelecionada = null;
+        let horaSelecionada = null;
+
+        window.onload = function() {
+            renderizarServicos();
+
+            if(idServicoInicial && idServicoInicial != '0') {
+                const card = document.getElementById(`card-servico-${idServicoInicial}`);
+                if(card) selecionarServico(parseInt(idServicoInicial), card);
+            }
+        };
+
+        function renderizarServicos() {
+            const container = document.getElementById('listaServicos');
+            container.innerHTML = servicos.map(s => `
+                <div class="service-card" id="card-servico-${s.id}" onclick="selecionarServico(${s.id}, this)">
+                    <div>
+                        <div class="fw-bold text-dark fs-5">${s.nome}</div>
+                        <div class="text-muted small">${s.duracao} min • ${s.preco.toLocaleString('pt-BR', {style: 'currency', currency: 'BRL'})}</div>
+                    </div>
+                    <div class="service-check"></div>
+                </div>
+            `).join('');
+        }
+
+        function selecionarServico(id, cardElement) {
+            document.querySelectorAll('.service-card').forEach(c => c.classList.remove('selected'));
+            cardElement.classList.add('selected');
+
+            servicoSelecionado = servicos.find(s => s.id === id);
+            document.getElementById('inputServicoId').value = id;
+
+            const btn = document.getElementById('btnGoStep2');
+            btn.disabled = false;
+            btn.classList.remove('btn-secondary');
+            btn.classList.add('btn-dark');
+            btn.onclick = () => mudarPasso(2);
+        }
+
+        function mudarPasso(passo) {
+            document.querySelectorAll('.step-section').forEach(el => el.classList.remove('step-active'));
+            document.getElementById(`step${passo}`).classList.add('step-active');
+            if(passo === 3) preencherResumo();
+        }
+
+        const dateInput = document.getElementById('inputDateDisplay');
+        dateInput.addEventListener('change', () => {
+            dataSelecionada = dateInput.value;
+            carregarHorarios();
+        });
+
+        function carregarHorarios() {
+            const area = document.getElementById('areaHorarios');
+            const btnStep3 = document.getElementById('btnGoStep3');
+
+            if(!dataSelecionada || !servicoSelecionado) return;
+
+            area.innerHTML = '<div class="text-center py-3"><div class="spinner-border text-secondary"></div></div>';
+
+            fetch(`?handler=HorariosDisponiveis&data=${dataSelecionada}&servicoId=${servicoSelecionado.id}`)
+                .then(r => r.json())
+                .then(lista => {
+                    if(lista.length === 0) {
+                        area.innerHTML = '<div class="col-12 text-center text-muted py-4">Sem horários vagos neste dia.</div>';
+                        return;
+                    }
+                    area.innerHTML = lista.map(hora => `
+                        <div class="col-3 col-md-2">
+                            <div class="time-slot" onclick="selecionarHora('${hora}', this)">${hora}</div>
+                        </div>
+                    `).join('');
+                });
+        }
+
+        function selecionarHora(hora, el) {
+            document.querySelectorAll('.time-slot').forEach(t => t.classList.remove('selected'));
+            el.classList.add('selected');
+            horaSelecionada = hora;
+            document.getElementById('inputDataHora').value = `${dataSelecionada}T${horaSelecionada}:00`;
+
+            const btn = document.getElementById('btnGoStep3');
+            btn.disabled = false;
+            btn.classList.remove('btn-secondary');
+            btn.classList.add('btn-dark');
+            btn.onclick = () => mudarPasso(3);
+        }
+
+        function preencherResumo() {
+            if(!servicoSelecionado) return;
+            document.getElementById('resumoServico').innerText = servicoSelecionado.nome;
+            document.getElementById('resumoPreco').innerText = servicoSelecionado.preco.toLocaleString('pt-BR', {style: 'currency', currency: 'BRL'});
+
+            const dataObj = new Date(dataSelecionada + 'T' + horaSelecionada);
+            const dataFormatada = dataObj.toLocaleDateString('pt-BR', { weekday: 'short', day: '2-digit', month: 'short' });
+            document.getElementById('resumoDataHora').innerText = `${dataFormatada} às ${horaSelecionada}`;
+        }
+    </script>
+}

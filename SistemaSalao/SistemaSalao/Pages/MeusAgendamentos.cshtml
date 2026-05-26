@@ -1,0 +1,131 @@
+﻿@page
+@model SistemaSalao.Pages.MeusAgendamentosModel
+@{
+    ViewData["Title"] = "Meus Agendamentos";
+}
+
+<div class="container mt-5">
+    <div class="text-center mb-5">
+        <h2 style="color: var(--rose-forte); font-weight: 700;">💖Meus Horários</h2>
+        <p class="text-muted">Gerencie seus próximos atendimentos.</p>
+    </div>
+
+    @if (Model.ListaAgendamentos.Count == 0)
+    {
+        <div class="text-center py-5">
+            <div class="mb-3 text-muted" style="font-size: 4rem; opacity: 0.3;">
+                <i class="bi bi-calendar2-heart"></i>
+            </div>
+            <h4>Você ainda não tem agendamentos.</h4>
+            <a asp-page="/Agendar" class="btn btn-primary rounded-pill mt-3 px-4 fw-bold"
+               style="background: var(--rose-forte); border: none;">
+                Marcar Agora
+            </a>
+        </div>
+    }
+    else
+    {
+        <div class="row justify-content-center">
+            <div class="col-md-9">
+                @foreach (var item in Model.ListaAgendamentos)
+                {
+                    <div class="card border-0 shadow-sm mb-4 hover-effect" style="border-radius: 20px; overflow: hidden;">
+                        <div class="card-body p-0">
+                            <div class="d-flex flex-column flex-md-row">
+                                <div class="p-3 text-center text-white d-flex flex-column justify-content-center"
+                                     style="background: linear-gradient(135deg, #c76f7f, #d48391); min-width: 130px;">
+                                    <span class="h3 fw-bold m-0">@item.DataHoraInicio.Day</span>
+                                    <span class="text-uppercase small">@item.DataHoraInicio.ToString("MMMM")</span>
+                                    <span class="badge bg-white text-dark mt-2 rounded-pill shadow-sm">@item.DataHoraInicio.ToString("HH:mm")</span>
+                                </div>
+
+                                <div class="p-4 flex-grow-1">
+                                    <div class="d-flex justify-content-between align-items-start mb-2">
+                                        <h5 class="fw-bold text-dark mb-0">@item.Servico?.Nome</h5>
+
+                                        @if (item.Status == "Confirmado")
+                                        {
+                                            <span class="badge bg-success rounded-pill">Confirmado</span>
+                                        }
+                                        else if (item.Status == "Pendente")
+                                        {
+
+                                            <span class="badge bg-warning text-dark rounded-pill">Pendente</span>
+                                        }
+                                        else if (item.Status == "Cancelado")
+                                        {
+
+                                            <span class="badge bg-danger rounded-pill">Cancelado</span>
+                                        }
+                                    </div>
+
+                                    <p class="text-muted small mb-3">
+                                        <i class="bi bi-clock"></i> Duração: @item.Servico?.Duracao min &nbsp;&nbsp;|&nbsp;&nbsp;
+                                        <i class="bi bi-tag"></i> Valor: @item.Servico?.Preco.ToString("C")
+                                    </p>
+
+                                    @if (item.Status != "Cancelado" && item.DataHoraInicio > DateTime.Now)
+                                    {
+                                        <div class="d-flex gap-2 mt-3 pt-3 border-top">
+                                            <button class="btn btn-sm btn-outline-danger rounded-pill px-3 fw-bold"
+                                                    data-bs-toggle="modal" data-bs-target="#modalCancelar"
+                                                    onclick="prepararCancelamento(@item.Id, '@item.Servico?.Nome', '@item.DataHoraInicio.ToString("dd/MM HH:mm")')">
+                                                <i class="bi bi-x-circle me-1"></i> Cancelar
+                                            </button>
+
+                                            <a asp-page="/Agendar" class="btn btn-sm btn-outline-secondary rounded-pill px-3 fw-bold"
+                                               title="Para mudar o horário, agende um novo">
+                                                <i class="bi bi-pencil me-1"></i> Remarcar
+                                            </a>
+                                        </div>
+                                    }
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+    }
+</div>
+
+<div class="modal fade" id="modalCancelar" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content border-0 shadow" style="border-radius: 20px;">
+            <div class="modal-body p-4 text-center">
+                <div class="mb-3 text-danger display-4">
+                    <i class="bi bi-exclamation-circle"></i>
+                </div>
+                <h4 class="fw-bold text-dark">Cancelar Agendamento?</h4>
+                <p class="text-muted">
+                    Você deseja cancelar o serviço <strong id="nomeServicoCancel"></strong> <br>
+                    marcado para <strong id="dataServicoCancel"></strong>?
+                </p>
+
+                <form method="post" asp-page-handler="Cancelar">
+                    <input type="hidden" name="id" id="idCancel" />
+                    <div class="d-flex justify-content-center gap-2 mt-4">
+                        <button type="button" class="btn btn-light rounded-pill px-4 fw-bold" data-bs-dismiss="modal">Não, manter</button>
+                        <button type="submit" class="btn btn-danger rounded-pill px-4 fw-bold">Sim, cancelar</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    // Função para passar os dados para o Modal
+    function prepararCancelamento(id, nome, data) {
+        document.getElementById('idCancel').value = id;
+        document.getElementById('nomeServicoCancel').innerText = nome;
+        document.getElementById('dataServicoCancel').innerText = data;
+    }
+</script>
+
+<style>
+    .hover-effect:hover {
+        transform: translateY(-3px);
+        transition: 0.3s;
+    }
+</style>

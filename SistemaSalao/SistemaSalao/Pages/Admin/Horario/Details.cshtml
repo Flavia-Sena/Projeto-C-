@@ -1,0 +1,74 @@
+﻿@page
+@model SistemaSalao.Pages_Admin_Horario.DetailsModel
+
+@{
+    ViewData["Title"] = "Detalhes da Regra";
+    Layout = "~/Pages/Admin/Shared/_LayoutAdmin.cshtml";
+
+    // Array para converter número em nome do dia
+    string[] diasSemana = { "Domingo", "Segunda-feira", "Terça-feira", "Quarta-feira", "Quinta-feira", "Sexta-feira", "Sábado" };
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2 style="color: var(--rose-forte); font-weight: 700;">📋 Detalhes da Regra</h2>
+                <a asp-page="./Index" class="btn btn-outline-secondary rounded-pill px-4">Voltar</a>
+            </div>
+
+            <div class="card shadow-sm border-0" style="border-radius: 20px;">
+                <div class="card-header bg-white border-bottom-0 pt-4 px-4 text-center">
+                    <h3 class="fw-bold" style="color: var(--rose-forte);">
+                        @diasSemana[Model.Horario.DiaSemana]
+                    </h3>
+                    @if (Model.Horario.Trabalha)
+                    {
+                        <span class="badge bg-success rounded-pill px-3">Aberto</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-danger rounded-pill px-3">Fechado</span>
+                    }
+                </div>
+
+                <div class="card-body p-4">
+                    @if (Model.Horario.Trabalha)
+                    {
+                        <div class="row text-center">
+                            <div class="col-6 mb-3">
+                                <label class="text-muted small fw-bold text-uppercase">Abre às</label>
+                                <p class="fs-4 text-dark mb-0">@Model.Horario.Entrada.ToString(@"hh\:mm")</p>
+                            </div>
+                            <div class="col-6 mb-3">
+                                <label class="text-muted small fw-bold text-uppercase">Fecha às</label>
+                                <p class="fs-4 text-dark mb-0">@Model.Horario.Saida.ToString(@"hh\:mm")</p>
+                            </div>
+
+                            @if (Model.Horario.InicioIntervalo != null)
+                            {
+                                <div class="col-12 mt-3">
+                                    <div class="p-2 bg-light rounded-3">
+                                        <small class="text-muted fw-bold">INTERVALO DE ALMOÇO</small>
+                                        <div class="fw-bold text-secondary">
+                                            @Model.Horario.InicioIntervalo?.ToString(@"hh\:mm") até @Model.Horario.FimIntervalo?.ToString(@"hh\:mm")
+                                        </div>
+                                    </div>
+                                </div>
+                            }
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="text-center py-4 text-muted">
+                            <i class="bi bi-moon-stars fs-1 mb-2"></i>
+                            <p>Não há atendimento neste dia da semana.</p>
+                        </div>
+                    }
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>

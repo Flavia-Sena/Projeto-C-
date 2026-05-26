@@ -1,0 +1,1014 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\admin\\servico\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\admin\\servico\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\admin\\servico\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\admin\\servico\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\admin\\servico\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\admin\\servico\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\admin\\servico\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\admin\\servico\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\admin\\servico\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\admin\\servico\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\admin\\shared\\_layoutadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\admin\\shared\\_layoutadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\meusagendamentos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\meusagendamentos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\meusagendamentos.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\meusagendamentos.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\admin\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\admin\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\areas\\identity\\pages\\account\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\areas\\identity\\pages\\account\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\admin\\agendamento\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\admin\\agendamento\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\admin\\agendamento\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\admin\\agendamento\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\admin\\shared\\_layoutadmin.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\admin\\shared\\_layoutadmin.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\servicos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\servicos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\servicos.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\servicos.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\areas\\identity\\pages\\account\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\areas\\identity\\pages\\account\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\admin\\agendamento\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\admin\\agendamento\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\admin\\agendamento\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\admin\\agendamento\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\admin\\agendamento\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\admin\\agendamento\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\admin\\agendamento\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\admin\\agendamento\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\models\\agendamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\models\\agendamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\admin\\horario\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\admin\\horario\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\admin\\horario\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\admin\\horario\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\migrations\\20260129032621_ajustefinalestrutura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\migrations\\20260129032621_ajustefinalestrutura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\admin\\servico\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\admin\\servico\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\admin\\servico\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\admin\\servico\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\admin\\servico\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\admin\\servico\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\admin\\servico\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\admin\\servico\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\admin\\servico\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\admin\\servico\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\admin\\horario\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\admin\\horario\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\admin\\horario\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\admin\\horario\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\admin\\horario\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\admin\\horario\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\admin\\horario\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\admin\\horario\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\admin\\agendamento\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\admin\\agendamento\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\admin\\agendamento\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\admin\\agendamento\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\admin\\agendamento\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\admin\\agendamento\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\admin\\agendamento\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\admin\\agendamento\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\models\\servico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\models\\servico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\models\\horario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\models\\horario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\filters\\adminauthorizationfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\filters\\adminauthorizationfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\migrations\\20260120040329_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\migrations\\20260120040329_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\migrations\\20260129184805_vincularusuarioagendamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\migrations\\20260129184805_vincularusuarioagendamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|c:\\users\\martta_moura\\source\\repos\\sistemasalao\\sistemasalao\\migrations\\20260129175412_adicionandoidentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60210B2D-2383-4AAF-89B1-E0027D768904}|SistemaSalao\\SistemaSalao.csproj|solutionrelative:sistemasalao\\migrations\\20260129175412_adicionandoidentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Servico\\Index.cshtml",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Admin\\Servico\\Index.cshtml",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Servico\\Index.cshtml",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Admin\\Servico\\Index.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAIwD0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-20T04:32:02.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Servico\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Admin\\Servico\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Servico\\Index.cshtml.cs",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Admin\\Servico\\Index.cshtml.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAwwC4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T04:32:45.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Servico\\Create.cshtml",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Admin\\Servico\\Create.cshtml",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Servico\\Create.cshtml",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Admin\\Servico\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-23T13:57:37.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Servico\\Edit.cshtml",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Admin\\Servico\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Servico\\Edit.cshtml",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Admin\\Servico\\Edit.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-22T21:56:13.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Servico\\Delete.cshtml",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Admin\\Servico\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Servico\\Delete.cshtml",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Admin\\Servico\\Delete.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAC8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-23T13:57:31.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_LayoutAdmin.cshtml",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Shared\\_LayoutAdmin.cshtml",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Admin\\Shared\\_LayoutAdmin.cshtml",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Shared\\_LayoutAdmin.cshtml",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Admin\\Shared\\_LayoutAdmin.cshtml",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAAAIUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-31T19:00:13.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Admin\\Index.cshtml",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Index.cshtml",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Admin\\Index.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-22T22:02:12.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MeusAgendamentos.cshtml",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\MeusAgendamentos.cshtml",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\MeusAgendamentos.cshtml",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\MeusAgendamentos.cshtml",
+              "RelativeToolTip": "SistemaSalao\\Pages\\MeusAgendamentos.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAgAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-31T19:56:57.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Index.cshtml",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAABYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-22T21:58:33.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-30T01:07:55.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAYwH8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-31T19:26:03.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MeusAgendamentos.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\MeusAgendamentos.cshtml.cs",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\MeusAgendamentos.cshtml.cs",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\MeusAgendamentos.cshtml.cs",
+              "RelativeToolTip": "SistemaSalao\\Pages\\MeusAgendamentos.cshtml.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAmwCEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T01:16:24.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Admin\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Index.cshtml.cs",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Admin\\Index.cshtml.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T19:31:45.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Logout.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "RelativeDocumentMoniker": "SistemaSalao\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "RelativeToolTip": "SistemaSalao\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T02:21:21.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeDocumentMoniker": "SistemaSalao\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeToolTip": "SistemaSalao\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-30T02:20:58.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Agendamento\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Admin\\Agendamento\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Agendamento\\Index.cshtml.cs",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Admin\\Agendamento\\Index.cshtml.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAiwEQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T20:43:50.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "SistemaSalao\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeToolTip": "SistemaSalao\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T18:30:11.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Agendamento\\Index.cshtml",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Admin\\Agendamento\\Index.cshtml",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Agendamento\\Index.cshtml",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Admin\\Agendamento\\Index.cshtml",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAowNEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-23T13:59:40.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "SistemaSalao\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "SistemaSalao\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-31T19:14:08.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_LayoutAdmin.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Shared\\_LayoutAdmin.cshtml.cs",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Admin\\Shared\\_LayoutAdmin.cshtml.cs",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Shared\\_LayoutAdmin.cshtml.cs",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Admin\\Shared\\_LayoutAdmin.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T18:59:49.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Servicos.cshtml",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Servicos.cshtml",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Servicos.cshtml",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Servicos.cshtml",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Servicos.cshtml",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwCoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-30T02:11:23.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Servicos.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Servicos.cshtml.cs",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Servicos.cshtml.cs",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Servicos.cshtml.cs",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Servicos.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T02:11:38.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "SistemaSalao\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "SistemaSalao\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-30T02:02:59.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "SistemaSalao\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "SistemaSalao\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-29T18:34:55.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "SistemaSalao\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-29T03:13:41.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "SistemaSalao\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "RelativeToolTip": "SistemaSalao\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-29T18:17:19.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Error.cshtml",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Error.cshtml",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Error.cshtml",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-30T01:08:24.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Privacy.cshtml",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-30T01:08:22.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "20260129184805_VincularUsuarioAgendamento.cs",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Migrations\\20260129184805_VincularUsuarioAgendamento.cs",
+              "RelativeDocumentMoniker": "SistemaSalao\\Migrations\\20260129184805_VincularUsuarioAgendamento.cs",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Migrations\\20260129184805_VincularUsuarioAgendamento.cs",
+              "RelativeToolTip": "SistemaSalao\\Migrations\\20260129184805_VincularUsuarioAgendamento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T18:48:05.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Agendamento\\Create.cshtml",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Admin\\Agendamento\\Create.cshtml",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Agendamento\\Create.cshtml",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Admin\\Agendamento\\Create.cshtml",
+              "ViewState": "AgIAADQAAAAAAAAAAAAjwEYAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-23T13:59:11.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\appsettings.json",
+              "RelativeDocumentMoniker": "SistemaSalao\\appsettings.json",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\appsettings.json",
+              "RelativeToolTip": "SistemaSalao\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-20T03:51:22.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Agendamento.cs",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Models\\Agendamento.cs",
+              "RelativeDocumentMoniker": "SistemaSalao\\Models\\Agendamento.cs",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Models\\Agendamento.cs",
+              "RelativeToolTip": "SistemaSalao\\Models\\Agendamento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T03:44:58.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Agendamento\\Delete.cshtml",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Admin\\Agendamento\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Agendamento\\Delete.cshtml",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Admin\\Agendamento\\Delete.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowEQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-23T13:59:18.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Agendamento\\Details.cshtml",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Admin\\Agendamento\\Details.cshtml",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Agendamento\\Details.cshtml",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Admin\\Agendamento\\Details.cshtml",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAAAGcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-23T13:59:24.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Agendamento\\Edit.cshtml",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Admin\\Agendamento\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Agendamento\\Edit.cshtml",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Admin\\Agendamento\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-23T13:59:31.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "SistemaSalao\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeToolTip": "SistemaSalao\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAADwv0UAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T18:37:22.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "20260129175412_AdicionandoIdentity.cs",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Migrations\\20260129175412_AdicionandoIdentity.cs",
+              "RelativeDocumentMoniker": "SistemaSalao\\Migrations\\20260129175412_AdicionandoIdentity.cs",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Migrations\\20260129175412_AdicionandoIdentity.cs",
+              "RelativeToolTip": "SistemaSalao\\Migrations\\20260129175412_AdicionandoIdentity.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T17:54:12.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "SistemaSalao\\Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "SistemaSalao\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T17:46:14.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Horario\\Index.cshtml",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Admin\\Horario\\Index.cshtml",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Horario\\Index.cshtml",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Admin\\Horario\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-23T13:58:49.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "SistemaSalao\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "SistemaSalao\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T03:47:33.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Program.cs",
+              "RelativeDocumentMoniker": "SistemaSalao\\Program.cs",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Program.cs",
+              "RelativeToolTip": "SistemaSalao\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T03:51:00.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "20260129032621_AjusteFinalEstrutura.cs",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Migrations\\20260129032621_AjusteFinalEstrutura.cs",
+              "RelativeDocumentMoniker": "SistemaSalao\\Migrations\\20260129032621_AjusteFinalEstrutura.cs",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Migrations\\20260129032621_AjusteFinalEstrutura.cs",
+              "RelativeToolTip": "SistemaSalao\\Migrations\\20260129032621_AjusteFinalEstrutura.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T03:26:22.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Horario\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Admin\\Horario\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Horario\\Index.cshtml.cs",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Admin\\Horario\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T21:54:30.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Servico\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Admin\\Servico\\Edit.cshtml.cs",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Servico\\Edit.cshtml.cs",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Admin\\Servico\\Edit.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T03:17:54.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Servico\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Admin\\Servico\\Details.cshtml.cs",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Servico\\Details.cshtml.cs",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Admin\\Servico\\Details.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T03:17:51.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Servico\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Admin\\Servico\\Delete.cshtml.cs",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Servico\\Delete.cshtml.cs",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Admin\\Servico\\Delete.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T03:17:48.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Servico\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Admin\\Servico\\Create.cshtml.cs",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Servico\\Create.cshtml.cs",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Admin\\Servico\\Create.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T03:17:45.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Servico\\Details.cshtml",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Admin\\Servico\\Details.cshtml",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Servico\\Details.cshtml",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Admin\\Servico\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-23T13:57:19.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Horario\\Edit.cshtml",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Admin\\Horario\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Horario\\Edit.cshtml",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Admin\\Horario\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-23T13:58:42.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Horario\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Admin\\Horario\\Edit.cshtml.cs",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Horario\\Edit.cshtml.cs",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Admin\\Horario\\Edit.cshtml.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAzwEkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T03:16:17.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Horario\\Details.cshtml",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Admin\\Horario\\Details.cshtml",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Horario\\Details.cshtml",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Admin\\Horario\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-23T13:58:35.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Horario\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Admin\\Horario\\Details.cshtml.cs",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Horario\\Details.cshtml.cs",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Admin\\Horario\\Details.cshtml.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAswBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T03:15:09.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Agendamento\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Admin\\Agendamento\\Edit.cshtml.cs",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Agendamento\\Edit.cshtml.cs",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Admin\\Agendamento\\Edit.cshtml.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T05:57:41.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Agendamento\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Admin\\Agendamento\\Details.cshtml.cs",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Agendamento\\Details.cshtml.cs",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Admin\\Agendamento\\Details.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T03:07:43.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Agendamento\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Admin\\Agendamento\\Delete.cshtml.cs",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Agendamento\\Delete.cshtml.cs",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Admin\\Agendamento\\Delete.cshtml.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAswEMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T14:09:31.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Agendamento\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\Admin\\Agendamento\\Create.cshtml.cs",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\Admin\\Agendamento\\Create.cshtml.cs",
+              "RelativeToolTip": "SistemaSalao\\Pages\\Admin\\Agendamento\\Create.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T14:08:39.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Servico.cs",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Models\\Servico.cs",
+              "RelativeDocumentMoniker": "SistemaSalao\\Models\\Servico.cs",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Models\\Servico.cs",
+              "RelativeToolTip": "SistemaSalao\\Models\\Servico.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T03:46:22.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Horario.cs",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Models\\Horario.cs",
+              "RelativeDocumentMoniker": "SistemaSalao\\Models\\Horario.cs",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Models\\Horario.cs",
+              "RelativeToolTip": "SistemaSalao\\Models\\Horario.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T03:45:23.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "SistemaSalao\\Pages\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "SistemaSalao\\Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-25T01:19:19.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "SistemaSalao\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "SistemaSalao\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAGQAAAAAAAAAAIBJwIcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-24T23:36:52.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "AdminAuthorizationFilter.cs",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Filters\\AdminAuthorizationFilter.cs",
+              "RelativeDocumentMoniker": "SistemaSalao\\Filters\\AdminAuthorizationFilter.cs",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Filters\\AdminAuthorizationFilter.cs",
+              "RelativeToolTip": "SistemaSalao\\Filters\\AdminAuthorizationFilter.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAUwCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T18:30:55.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "20260120040329_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Migrations\\20260120040329_InitialCreate.cs",
+              "RelativeDocumentMoniker": "SistemaSalao\\Migrations\\20260120040329_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\martta_moura\\source\\repos\\SistemaSalao\\SistemaSalao\\Migrations\\20260120040329_InitialCreate.cs",
+              "RelativeToolTip": "SistemaSalao\\Migrations\\20260120040329_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T04:03:30.179Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

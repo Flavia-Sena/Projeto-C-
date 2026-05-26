@@ -1,0 +1,191 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Painel Admin</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+
+    <style>
+        :root {
+            --rose-forte: #c76f7f;
+            --rose-claro: #ffeef0;
+            --branco-fundo: #fdfbfb;
+        }
+
+        body {
+            background-color: var(--branco-fundo);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+        }
+
+        /* NÃO PRECISAMOS MAIS DO WRAPPER FLEX */
+        /* Apenas a estrutura padrão */
+
+        /* BARRA LATERAL (SIDEBAR) - AGORA 100% FIXA */
+        .sidebar {
+            width: 260px;
+            background-color: var(--rose-forte);
+            color: white;
+            /* AQUI ESTÁ O SEGREDO DO "FIXADO" */
+            position: fixed; /* Fixa na tela, ignora a rolagem */
+            top: 0; /* Cola no topo */
+            left: 0; /* Cola na esquerda */
+            height: 100vh; /* Ocupa 100% da altura VISÍVEL da tela */
+
+            display: flex;
+            flex-direction: column;
+            padding: 20px;
+            box-shadow: 4px 0 10px rgba(0,0,0,0.05);
+            z-index: 1000; /* Fica por cima de tudo */
+            overflow-y: auto; /* Se o menu for gigante, cria rolagem interna */
+        }
+
+        /* CONTEÚDO PRINCIPAL - EMPURRADO PARA O LADO */
+        .main-content {
+            margin-left: 260px; /* Deixa espaço para a barra fixa */
+            padding: 0;
+            min-height: 100vh;
+            width: calc(100% - 260px); /* Ocupa o resto da largura */
+        }
+
+        /* --- O RESTO CONTINUA IGUAL --- */
+        .sidebar-brand h4 {
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .nav-link {
+            color: rgba(255,255,255,0.9);
+            padding: 12px 15px;
+            border-radius: 10px;
+            margin-bottom: 5px;
+            transition: 0.3s;
+            display: flex;
+            align-items: center;
+        }
+
+            .nav-link:hover, .nav-link.active {
+                background-color: rgba(255,255,255,0.2);
+                color: white;
+                transform: translateX(5px);
+            }
+
+            .nav-link i {
+                font-size: 1.2rem;
+                margin-right: 10px;
+                width: 25px;
+                text-align: center;
+            }
+
+        .btn-sair {
+            background-color: rgba(0,0,0,0.1);
+            color: white;
+            border: 1px solid rgba(255,255,255,0.2);
+            width: 100%;
+            padding: 10px;
+            border-radius: 10px;
+            text-align: left;
+            transition: 0.3s;
+        }
+
+            .btn-sair:hover {
+                background-color: #dc3545;
+                border-color: #dc3545;
+                color: white;
+            }
+
+        /* Ajuste para celular (responsivo) */
+        @@media (max-width: 768px) {
+            .sidebar {
+                position: fixed;
+                z-index: 1050;
+                height: 100%;
+                width: 75%;
+                left: -100%; /* Começa escondido na esquerda */
+            }
+
+        .main-content {
+            margin-left: 0;
+            width: 100%;
+        }
+
+        }
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        <nav class="sidebar">
+
+            <div class="sidebar-brand mb-5 text-center">
+                <h4><i class="bi bi-flower1"></i> EuBella</h4>
+                <small class="text-white-50">Painel Administrativo</small>
+            </div>
+
+            @{
+                // Pega o endereço da página atual para saber onde estamos
+                var path = ViewContext.RouteData.Values["Page"]?.ToString() ?? "";
+            }
+
+            <ul class="nav flex-column mb-auto mt-4">
+                
+                <li class="nav-item">
+                    <a href="/Admin/Index" 
+                       class="nav-link @(path == "/Admin/Index" ? "active" : "")">
+                        <i class="bi bi-grid-1x2-fill"></i> Dashboard
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="/Admin/Agendamento/Index" 
+                       class="nav-link @(path.Contains("/Admin/Agendamento") ? "active" : "")">
+                        <i class="bi bi-calendar-check"></i> Agendamentos
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="/Admin/Servico/Index" 
+                       class="nav-link @(path.Contains("/Admin/Servico") ? "active" : "")">
+                        <i class="bi bi-scissors"></i> Serviços
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="/Admin/Horario/Index" 
+                       class="nav-link @(path.Contains("/Admin/Horario") ? "active" : "")">
+                        <i class="bi bi-clock-history"></i> Horários
+                    </a>
+                </li>
+
+            </ul>
+
+            <div class="mt-auto">
+                <form class="form-inline" asp-area="Identity" asp-page="/Account/Logout" asp-route-returnUrl="@Url.Page("/", new { area = "" })" method="post">
+                    <button type="submit" class="btn btn-sair d-flex align-items-center">
+                        <i class="bi bi-box-arrow-left me-2"></i> Sair do Sistema
+                    </button>
+                </form>
+            </div>
+
+        </nav>
+
+        <main class="main-content">
+            <nav class="navbar navbar-light bg-white shadow-sm px-4 py-3 mb-4">
+                <button class="btn d-md-none border-0"><i class="bi bi-list fs-4"></i></button>
+                <div class="ms-auto fw-bold text-secondary">
+                    Olá, Administradora! ✨
+                </div>
+            </nav>
+
+            <div class="px-4">
+                @RenderBody()
+            </div>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

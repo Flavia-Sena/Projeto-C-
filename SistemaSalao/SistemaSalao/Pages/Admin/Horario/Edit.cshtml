@@ -1,0 +1,95 @@
+﻿@page
+@model SistemaSalao.Pages_Admin_Horario.EditModel
+
+@{
+    ViewData["Title"] = "Editar Regra";
+    Layout = "~/Pages/Admin/Shared/_LayoutAdmin.cshtml";
+
+    string[] diasSemana = { "Domingo", "Segunda-feira", "Terça-feira", "Quarta-feira", "Quinta-feira", "Sexta-feira", "Sábado" };
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h2 style="color: var(--rose-forte); font-weight: 700;">✏️ Editar Regra</h2>
+            <p class="text-muted">Ajuste o horário padrão para este dia da semana.</p>
+        </div>
+    </div>
+
+    <div class="card shadow-sm border-0" style="border-radius: 20px;">
+        <div class="card-body p-5">
+
+            <form method="post">
+                <div asp-validation-summary="ModelOnly" class="alert alert-danger" role="alert"></div>
+
+                <input type="hidden" asp-for="Horario.Id" />
+                <input type="hidden" asp-for="Horario.DiaSemana" />
+
+                <div class="d-flex align-items-center mb-4 pb-3 border-bottom">
+                    <div class="me-3 display-6 text-secondary">
+                        <i class="bi bi-calendar-week"></i>
+                    </div>
+                    <div>
+                        <small class="text-muted fw-bold text-uppercase">Editando</small>
+                        <h3 class="mb-0 fw-bold" style="color: var(--rose-forte);">
+                            @diasSemana[Model.Horario.DiaSemana]
+                        </h3>
+                    </div>
+                    <div class="ms-auto">
+                        <div class="form-check form-switch">
+                            <input class="form-check-input" type="checkbox" role="switch" asp-for="Horario.Trabalha" style="width: 3em; height: 1.5em;">
+                            <label class="form-check-label ms-2 fw-bold mt-1" asp-for="Horario.Trabalha">Haverá atendimento?</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col-md-6 mb-4">
+                        <label asp-for="Horario.Entrada" class="form-label fw-bold text-secondary">Horário de Abertura</label>
+                        <input asp-for="Horario.Entrada" type="time" class="form-control form-control-lg rounded-pill" />
+                        <span asp-validation-for="Horario.Entrada" class="text-danger small"></span>
+                    </div>
+
+                    <div class="col-md-6 mb-4">
+                        <label asp-for="Horario.Saida" class="form-label fw-bold text-secondary">Horário de Fechamento</label>
+                        <input asp-for="Horario.Saida" type="time" class="form-control form-control-lg rounded-pill" />
+                        <span asp-validation-for="Horario.Saida" class="text-danger small"></span>
+                    </div>
+                </div>
+
+                <div class="p-3 bg-light rounded-3 mb-4">
+                    <h6 class="text-muted fw-bold mb-3"><i class="bi bi-cup-hot me-2"></i>Intervalo de Almoço (Opcional)</h6>
+                    <div class="row">
+                        <div class="col-md-6 mb-3 mb-md-0">
+                            <label class="form-label small">Saída para Almoço</label>
+                            <input asp-for="Horario.InicioIntervalo" type="time" class="form-control rounded-pill" />
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label small">Retorno do Almoço</label>
+                            <input asp-for="Horario.FimIntervalo" type="time" class="form-control rounded-pill" />
+                        </div>
+                    </div>
+                </div>
+
+                <hr class="my-4 opacity-10">
+
+                <div class="d-flex gap-2">
+                    <button type="submit" class="btn btn-primary px-5 py-2 rounded-pill fw-bold border-0 shadow-sm"
+                            style="background: linear-gradient(90deg, #c76f7f, #d48391);">
+                        💾 Salvar Regra
+                    </button>
+
+                    <a asp-page="./Index" class="btn btn-light text-secondary px-4 py-2 rounded-pill fw-bold border">
+                        Voltar
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

@@ -1,0 +1,136 @@
+/* --- TEMA ROSE MIMOSO --- */
+:root {
+    --rose-forte: #c76f7f; /* Cor dos botões e destaques */
+    --rose-suave: #eecbc9; /* Cor de fundos secundários */
+    --rose-fundo: #fff5f6; /* Cor de fundo da página (bem clarinho) */
+    --texto-escuro: #5d4045; /* Cor da letra (não é preto, é um vinho escuro) */
+    --branco: #ffffff;
+    --sombra: 0 4px 15px rgba(199, 111, 127, 0.15); /* Sombra rosada */
+}
+
+body {
+    background-color: var(--rose-fundo);
+    color: var(--texto-escuro);
+    font-family: 'Quicksand', sans-serif; /* Aplica a fonte nova */
+}
+
+/* Títulos Elegantes */
+h1, h2, h3, h4, h5, h6 {
+    color: var(--rose-forte);
+    font-weight: 700;
+}
+
+/* --- CARDS (Cartões) --- */
+.card {
+    border: none;
+    border-radius: 20px; /* Bordas bem redondinhas */
+    box-shadow: var(--sombra);
+    background-color: var(--branco);
+    transition: transform 0.2s;
+}
+
+    .card:hover {
+        transform: translateY(-5px); /* Efeito de flutuar ao passar o mouse */
+    }
+
+.card-header {
+    background-color: var(--rose-suave);
+    color: var(--texto-escuro);
+    border-radius: 20px 20px 0 0 !important;
+    border-bottom: none;
+    font-weight: bold;
+}
+
+/* --- BOTÕES --- */
+/* Transforma o botão azul (primary) em Rose */
+.btn-primary {
+    background-color: var(--rose-forte);
+    border-color: var(--rose-forte);
+    border-radius: 50px; /* Botão formato de pílula */
+    padding: 10px 25px;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+    .btn-primary:hover {
+        background-color: #a85665; /* Um rose mais escuro no hover */
+        border-color: #a85665;
+        box-shadow: 0 4px 10px rgba(168, 86, 101, 0.4);
+    }
+
+/* Transforma o botão cinza/outline */
+.btn-outline-secondary, .btn-secondary {
+    border-radius: 50px;
+    color: var(--texto-escuro);
+}
+
+/* --- INPUTS E FORMULÁRIOS --- */
+.form-control, .form-select {
+    border-radius: 15px;
+    border: 2px solid #f0dfe2;
+    padding: 10px 15px;
+    color: var(--texto-escuro);
+}
+
+    .form-control:focus, .form-select:focus {
+        border-color: var(--rose-forte);
+        box-shadow: 0 0 0 0.2rem rgba(199, 111, 127, 0.25);
+    }
+
+/* --- NAVBAR (Barra do topo) --- */
+.navbar {
+    background: linear-gradient(135deg, var(--rose-forte), #d48391) !important;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.navbar-brand, .nav-link {
+    color: white !important;
+    font-weight: 600;
+}
+
+/* --- TABELAS --- */
+.table thead th {
+    background-color: var(--rose-suave);
+    color: var(--texto-escuro);
+    border: none;
+}
+/* --- ESTILO DOS BOTÕES DE HORÁRIO (Igual ao App) --- */
+.btn-time {
+    border: 1px solid #e0e0e0;
+    background-color: white;
+    color: #555;
+    border-radius: 12px; /* Cantos arredondados */
+    padding: 10px 20px;
+    font-weight: 500;
+    font-size: 14px;
+    transition: all 0.2s;
+    min-width: 80px;
+}
+
+    .btn-time:hover {
+        border-color: var(--rose-forte);
+        background-color: #fff5f6;
+        color: var(--rose-forte);
+    }
+
+    /* Quando o horário é selecionado */
+    .btn-time.active {
+        background-color: var(--rose-forte) !important;
+        color: white !important;
+        border-color: var(--rose-forte) !important;
+        box-shadow: 0 4px 10px rgba(199, 111, 127, 0.4);
+        transform: scale(1.05);
+    }
+
+/* Inputs do formulário mais suaves */
+.form-control-soft {
+    background-color: #f8f9fa;
+    border: 1px solid #eee;
+    padding: 12px;
+}
+
+    .form-control-soft:focus {
+        background-color: white;
+        border-color: var(--rose-forte);
+        box-shadow: none;
+    }

@@ -1,0 +1,80 @@
+﻿@page
+@model SistemaSalao.Pages.ServicosModel
+@{
+    ViewData["Title"] = "Nossos Serviços";
+}
+
+<div class="container mt-5 mb-5">
+    <div class="text-center mb-5">
+        <h2 style="color: var(--rose-forte); font-weight: 700;">🌸 Menu de Serviços</h2>
+        <p class="text-muted">Conheça nossos tratamentos e valores.</p>
+    </div>
+
+    <div class="row g-4">
+        @foreach (var servico in Model.ListaServicos)
+        {
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm hover-card" style="border-radius: 20px;">
+                    <div class="card-body p-4 text-center d-flex flex-column justify-content-center">
+
+                        <div class="icon-servico mb-3 mx-auto">
+                            <i class="bi bi-stars"></i>
+                        </div>
+
+                        <h4 class="card-title fw-bold text-dark">@servico.Nome</h4>
+
+                        <div class="my-3">
+                            <span class="badge bg-light text-dark rounded-pill px-3 py-2 border">
+                                <i class="bi bi-clock me-1"></i> @servico.Duracao min
+                            </span>
+                        </div>
+
+                        <h3 style="color: var(--rose-forte); font-weight: 700;">
+                            @servico.Preco.ToString("C", new System.Globalization.CultureInfo("pt-BR"))
+                        </h3>
+                    </div>
+                    <div class="card-footer bg-transparent border-0 pb-4 pt-0 text-center">
+                        <a asp-page="/Agendar" class="btn btn-outline-danger rounded-pill px-4 fw-bold"
+                           style="border-color: var(--rose-forte); color: var(--rose-forte);">
+                            Agendar
+                        </a>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>
+
+<style>
+    :root {
+        --rose-forte: #c76f7f;
+        --rose-claro: #ffeef0;
+    }
+
+    .hover-card {
+        transition: transform 0.3s;
+        background: white;
+    }
+
+        .hover-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1) !important;
+        }
+
+    .icon-servico {
+        width: 70px;
+        height: 70px;
+        background-color: var(--rose-claro);
+        color: var(--rose-forte);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.8rem;
+    }
+
+    .btn-outline-danger:hover {
+        background-color: var(--rose-forte);
+        color: white;
+    }
+</style>
